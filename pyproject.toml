@@ -1,0 +1,9 @@
+[project]
+name = "hisaab"
+version = "0.1.0"
+description = "A hostel expense splitter. Money is always integer paise."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
